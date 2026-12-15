@@ -18,8 +18,7 @@ export const Navbar = () => {
 
   return (
     <>
-      <div className={`
-      layout-container flex items-center justify-between   h-16  text-white  `}>
+      <div className={`layout-container flex items-center justify-between   h-16  text-white  `}>
         <div className="logo flex items-center gap-3">
           {mobileMenu ? (
             <IoClose

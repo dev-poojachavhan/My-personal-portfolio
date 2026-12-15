@@ -19,7 +19,7 @@ import { ErrorPage } from './Components/pages/ErrorPage'
       {
         path: "/",
         element: <Layout />,
-         errorElement: <ErrorPage/>,
+        //  errorElement: <ErrorPage/>,
         children: [
           
           {

@@ -122,8 +122,7 @@ export const Skills = () => {
 
       {/* Flask + Icons */}
       <div
-        className="relative flex justify-center md:justify-center w-full 
-   h-[220px] md:h-[300px] reveal"
+        className="relative flex justify-center md:justify-center w-full h-[220px] md:h-[300px] reveal"
       >
         {/* Flask */}
       
@@ -131,20 +130,19 @@ export const Skills = () => {
   
   <div
     className={`flask-inner 
-    ${isMobile ? "flask-wrapper" : "mobile-flask-wrapper"} 
-    ${pour ? "show-flask tilt" : ""}
-    w-[200px] h-[200px] md:w-[380px] md:h-[350px]`}
-  >
+                ${isMobile ? "flask-wrapper" : "mobile-flask-wrapper"} 
+                ${pour ? "show-flask tilt" : ""}
+                w-[200px] h-[200px] md:w-[380px] md:h-[350px]`}
+       >
         
           <img src={flaskImage} alt="Image of flask" className="flask-img" />
 
           <div
             className="liquid-mask w-[70px] h-[90px] bottom-[20px] right-[55px]
-           md:w-[125px] md:h-[150px] md:bottom-[36px] md:left-[130px]"
+                        md:w-[125px] md:h-[150px] md:bottom-[36px] md:left-[130px]"
           >
             <div
-              className="liquid  md:w-[115%] md:h-[180%] md:top-0
-              w-[70%] h-[100%]  "
+              className="liquid  md:w-[115%] md:h-[180%] md:top-0 w-[70%] h-[100%]  "
             ></div>
           </div>
 
@@ -152,7 +150,7 @@ export const Skills = () => {
 
           <div
             className="absolute bottom-[18px] left-[44px] w-[64] h-[80] text-lg
-           md:bottom-[36px] md:left-[130px] w-[120px] h-[150px] pointer-events-none text-white md:text-2xl"
+                       md:bottom-[36px] md:left-[130px] w-[120px] h-[150px] pointer-events-none text-white md:text-2xl"
           >
             <div className="relative  w-full h-full ">
               {techSkills.map((item, index) => {
@@ -190,8 +188,7 @@ export const Skills = () => {
       {/* Cards */}
       <div className="cards-container w-full md:h-[150px] h-[240px]  flex justify-center items-end  ">
         <ul
-          className="flex flex-wrap h-full  justify-center items-end md:flex-nowrap
-  gap-4 md:gap-10  "
+          className="flex flex-wrap h-full  justify-center items-end md:flex-nowrap gap-4 md:gap-10  "
         >
           {techSkills.map((curElem, index) => {
             return (

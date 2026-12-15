@@ -3,13 +3,12 @@ import aboutImage from "../../assets/images/about1.webp";
 import { useReveal } from "../hooks/useReveal";
 
 export const About = () => {
-
   const revealRef = useReveal();
 
   return (
-  
-  
-    <div ref={revealRef} id="about"
+    <div
+      ref={revealRef}
+      id="about"
       className="layout-container max-w-full min-h-screen  bg-gray-900  
                  flex justify-center flex-col gap-10 py-10"
     >
@@ -33,7 +32,7 @@ export const About = () => {
             ></div>
 
             {/* Image */}
-            <img 
+            <img
               src={aboutImage}
               alt="about image avatar"
               className="relative h-auto h-[210px] w-[160px] max-h-[420px] md:w-[320px] object-contain
@@ -51,8 +50,10 @@ export const About = () => {
             </h1>
 
             <div className="mt-6  text-gray-300">
-              <p className="leading-relaxed text-sm md:text-base text-center
-                md:text-left">
+              <p
+                className="leading-relaxed text-sm md:text-base text-center
+                md:text-left"
+              >
                 I’m a Frontend Developer focused on building scalable,
                 performant, and user-centric web applications. My work is
                 grounded in writing clean, maintainable code and translating
@@ -100,7 +101,8 @@ export const About = () => {
           <p className="mt-3 text-sm text-purple-400">Tech: React, Tailwind</p>
 
           <a
-            href="https://mahavirpeb.com/" target="_blank"
+            href="https://mahavirpeb.com/"
+            target="_blank"
             className="inline-block mt-4 text-sm text-purple-300 hover:text-white transition"
           >
             🔗 View Live Project

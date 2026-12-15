@@ -12,59 +12,30 @@ export const Projects = () => {
   const projectList = [
     {
       id: 1,
+      Title: 'StockWatch',
+      summary: "Real-time stock and crypto dashboard featuring watchlists,TradingView charts, market heatmaps, portfolio analytics,and live financial news",
+      image: StockImage,
+      liveLink: "https://stockwatch-3dd.pages.dev/",
+      codeLink : "https://github.com/dev-poojachavhan/Stocks-WatchList"
+    },
+    {
+      id: 2,
       Title: 'Todo App',
-      summary: "Some quick example text to build on the card title and make up the bulk of the card's   content.",
+      summary: "Comming Soon...",
       image: TodoImage
 
       
     },
     {
-      id: 2,
-      Title: 'Stock WatchTime',
-      summary: "Some quick example text to build on the card title and make up the bulk of the card's   content.",
-      image: StockImage
-    },
-    {
       id: 3,
       Title: 'Health Insurance planner',
-      summary: "Some quick example text to build on the card title and make up the bulk of the card's   content.",
+      summary: "Comming Soon...",
       image:PolicyImage
       
     }
   ]
 
-// useEffect(() => {
-//   const grid = document.querySelector(".grid-layer");
 
-//   let ticking = false;
-//    let windowSize = window.visualViewport
-
-//   const handleMouseMove = (e) => {
-//     if (!ticking) {
-//       window.requestAnimationFrame(() => {
-//         const { innerWidth, innerHeight } = window;
-
-//         const x = (e.clientX / innerWidth - 0.5) * 6;
-//         const y = (e.clientY / innerHeight - 0.5) * 6;
-
-//         if (grid) {
-//           grid.style.transform = `
-//             perspective(600px)
-//             rotateX(${65 - y}deg)
-//             rotateY(${x}deg)
-//           `;
-//         }
-
-//         ticking = false;
-//       });
-
-//       ticking = true;
-//     }
-//   };
-
-//   window.addEventListener("mousemove", handleMouseMove);
-//   return () => window.removeEventListener("mousemove", handleMouseMove);
-// }, []);
 
   
   useEffect(() => {
